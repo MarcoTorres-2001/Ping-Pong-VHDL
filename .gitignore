@@ -1,0 +1,140 @@
+# ==========================================
+# VHDL / FPGA Generic .gitignore
+# Compatible con Vivado, Quartus, ModelSim,
+# QuestaSim, GHDL e ISim
+# ==========================================
+
+# ======================
+# Archivos temporales
+# ======================
+*.log
+*.jou
+*.str
+*.tmp
+*.bak
+*.cache
+*.pid
+*.out
+
+# ======================
+# Archivos de simulación
+# ======================
+*.wlf
+*.vcd
+*.ghw
+*.fst
+*.asdb
+*.vstf
+*.vho
+
+transcript
+vsim.wlf
+modelsim.ini
+
+work/
+work_lib/
+
+# ======================
+# ModelSim / QuestaSim
+# ======================
+vsim.dbg
+wlft*
+*.mpf
+*.cr.mti
+*.mti
+*.dbg
+*.ucdb
+
+# ======================
+# Vivado
+# ======================
+.Xil/
+.cache/
+.hw/
+.ip_user_files/
+.sim/
+.runs/
+.gen/
+.srcs/
+
+vivado*.log
+vivado*.jou
+usage_statistics_webtalk.xml
+usage_statistics_webtalk.html
+webtalk*.jou
+webtalk*.log
+
+*.xpr.user
+*.str
+
+# Bitstreams y salidas generadas
+*.bit
+*.bin
+*.mcs
+
+# ======================
+# Quartus
+# ======================
+db/
+incremental_db/
+simulation/
+greybox_tmp/
+
+*.qws
+*.qdf
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.jdi
+*.sof
+*.pof
+*.rbf
+
+# ======================
+# ISim
+# ======================
+isim/
+fuse.log
+isim.log
+xlnx_auto_0_xdb/
+xst/
+xst.log
+
+# ======================
+# GHDL
+# ======================
+*.cf
+
+# ======================
+# Archivos generados
+# ======================
+*.o
+*.obj
+*.exe
+*.dll
+
+# ======================
+# Editores
+# ======================
+.vscode/
+.idea/
+
+*.swp
+*.swo
+*~
+
+# ======================
+# Sistema operativo
+# ======================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ======================
+# Python (scripts auxiliares)
+# ======================
+__pycache__/
+*.pyc
+venv/
+.env
